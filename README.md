@@ -1,6 +1,6 @@
 # Hi, I'm Paul 👋
 
-I run **[SquadHub](https://squadhub.ai)**, a property-maintenance SaaS platform for property managers and contractors, now in **beta**. It runs **[Help Squad](https://helpsquad.us)**, a real maintenance company in Los Angeles, every day.
+I run **[SquadHub](https://squadhub.ai)**, a property-maintenance SaaS platform for property managers and contractors, now in **beta**. A maintenance company in Los Angeles runs on it every day.
 
 **I'm not a developer by background.** In April 2026 I took over SquadHub, a 600k-line platform started in 2020, and I've run it since with AI agents: **Claude, Cursor and Codex**. I decide what gets built, how the money works and when it ships. The agents write and challenge the code.
 
@@ -66,4 +66,4 @@ The working hub behind this has:
 
 - 🌐 [squadhub.ai](https://squadhub.ai): the product
 - 🔐 [squadhub.pro](https://squadhub.pro): the live app (sign-in)
-- 🔧 [helpsquad.us](https://helpsquad.us): the business that runs on it
+- 🔧 [fso.squadhub.pro](https://fso.squadhub.pro): the field technician app (sign-in)
