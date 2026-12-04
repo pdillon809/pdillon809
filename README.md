@@ -1,6 +1,8 @@
 # Hi, I'm Paul 👋
 
-I build **[SquadHub](https://squadhub.ai)**, a property-maintenance SaaS platform for property managers and contractors, now in **beta**. It runs **[Help Squad](https://helpsquad.us)**, a real maintenance company in Los Angeles, every day.
+I run **[SquadHub](https://squadhub.ai)**, a property-maintenance SaaS platform for property managers and contractors, now in **beta**. It runs **[Help Squad](https://helpsquad.us)**, a real maintenance company in Los Angeles, every day.
+
+**I'm not a developer by background.** In April 2026 I took over SquadHub, a 600k-line platform started in 2020, and I've run it since with AI agents: **Claude, Cursor and Codex**. I decide what gets built, how the money works and when it ships. The agents write and challenge the code.
 
 The code is private. This page is what it looks like from the inside.
 
@@ -41,7 +43,7 @@ Under that sits a full operations platform:
 
 ## How I build it: a team of AI agents
 
-The codebase dates back to 2020. I've led it since April 2026, working with AI agents that each have a defined role:
+I don't write the code myself. I write the rules the agents work by, decide each product and money question, and approve every release. Each agent has a defined role:
 
 - **Claude** plans, writes the briefs and reviews the code. One Claude session is the **"GitHub manager"**, and it is the only one allowed to create branches, commit, merge, release or run database scripts. Every release is checked against what's live afterwards.
 - **Cursor** writes the code, each job in its own work folder, from a brief that's already been agreed.
